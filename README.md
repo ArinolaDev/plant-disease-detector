@@ -6,7 +6,7 @@ The model was custom trained on 2,320 plant disease images to detect 30 differen
 ---
 
 ## 🚀 Live Demo
-👉 [Click here to try the app]() ← add link after deployment
+👉 [Click here to try the app](https://plant-disease-detector1234.streamlit.app/) 
 
 
 📱 **Mobile friendly** open on your phone browser and upload 
